@@ -33,9 +33,11 @@ SOFTWARE.
 
 ## 2. Noto Sans KR and Noto Serif KR (SIL Open Font License 1.1)
 
-The installer copies Noto Sans KR and Noto Serif KR (Regular, Bold) to the tablet for Korean text.
+The installer copies Noto Sans KR and Noto Serif KR (Regular, Bold) to the tablet for Korean text. The fonts are
+unmodified, and each font file also carries its copyright notice and this license in its metadata.
 
-Copyright 2014-2021 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'.
+Noto Sans KR: Copyright 2014-2021 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'.
+Noto Serif KR: Copyright 2017-2024 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'.
 
 ```
 This Font Software is licensed under the SIL Open Font License,
@@ -143,8 +145,9 @@ Qt source code: https://download.qt.io/official_releases/qt/
 
 For the rePlanable entry in the reMarkable app's side menu, the installer puts xovi into /home/root/xovi when the tablet
 has none. It is the unmodified upstream release (xovi-aarch64.tar.gz of rm-xovi-extensions v19-23052026), run as a
-separate program. rePlanable adds only a data file for it (a menu description read by qt-resource-rebuilder) and
-contains none of its code. License: https://www.gnu.org/licenses/gpl-3.0.html
+separate program. rePlanable adds only data files for it (replanable.qmd, the menu entry that qt-resource-rebuilder
+reads; replanable.rcc, the planner's screens; and systemd settings for the reMarkable app's service) and contains none
+of its code. License: https://www.gnu.org/licenses/gpl-3.0.html
 - xovi v0.3.3 (https://github.com/asivery/xovi)
 - rm-xovi-extensions with qt-resource-rebuilder and qmldiff (https://github.com/asivery/rm-xovi-extensions,
   https://github.com/asivery/qmldiff)
@@ -155,7 +158,17 @@ The package's licenses/xovi folder has the license texts and the complete source
 English text uses EB Garamond and Noto Sans, which come with the reMarkable system (SIL Open Font License 1.1).
 rePlanable loads them from the tablet and does not distribute them.
 
-## 6. Tools used on the PC (not included)
+## 6. The installer's Python (included in the package)
 
-The PC installer uses paramiko (LGPL 2.1) and the PC preview uses PySide6 (LGPL v3). Both are installed separately
-with pip and are not part of the rePlanable package.
+The installer runs on its own copy of Python, so nothing needs to be installed on the PC. The package's `runtime`
+folder holds these, unmodified; each one's license text is next to it (`LICENSE.txt` of Python, and the
+`*.dist-info/licenses` folders of the libraries):
+
+- Python 3.13 (Python Software Foundation License), as built by python-build-standalone
+  (https://github.com/astral-sh/python-build-standalone, MPL 2.0 build scripts). Python includes OpenSSL (Apache
+  License 2.0), SQLite (public domain), zlib, bzip2, xz, libffi, expat and mpdecimal under their own permissive
+  licenses. Tcl/Tk (tkinter, IDLE) is removed from it.
+- paramiko (GNU LGPL 2.1, https://github.com/paramiko/paramiko), shipped as its Python source, so it can be
+  replaced with any compatible version.
+- cryptography (Apache License 2.0 or BSD), bcrypt (Apache License 2.0), PyNaCl with libsodium (Apache License 2.0,
+  ISC), cffi (MIT), pycparser (BSD) and invoke (BSD), which paramiko needs.
