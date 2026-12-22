@@ -2,7 +2,7 @@
 
 # rePlanable: reMarkable Paper Pro Move용 캘린더 플래너
 
-**버전 3.0.0** · [English](intro_en.md)
+**버전 3.1.0** · [English](intro_en.md)
 
 reMarkable의 가장 큰 장점은 노트 말고는 아무것도 하지 않는다는 점이에요. 알림도, 앱도 없이 쓰는 일에만 집중할 수 있죠.
 rePlanable은 그 장점을 그대로 두고, 노트 쓰는 사람에게 꼭 필요한 **플래너** 하나만 더하는 추가 앱이에요.
@@ -47,10 +47,16 @@ reMarkable 앱의 **사이드 메뉴에서 rePlanable**을 누르면 앱 안에�
 - 하루 종일, 여러 날 일정, 시작·종료 시간(15분·1시간 단위 버튼), 달력으로 날짜 선택.
 - 반복: 매일, 매주, 매월, 매년 등. 반복 일정을 바꾸거나 지울 때 "이 일정만 / 이후 모두 / 전체"를 고를 수 있어요.
 - 저장할 캘린더를 고를 수 있어요 (쓰기 가능한 캘린더만 표시). 기본 캘린더는 설정에서 정해요.
-- 노트가 달린 일정을 지워도 노트북은 지워지지 않고 남아요. 필요 없으면 reMarkable에서 직접 지우세요.
+- 노트가 달린 일정을 지우면 **Delete notes too?**로 물어봐요. 노트북을 reMarkable 휴지통으로 옮기거나(복원 가능) 그대로 둘 수 있어요.
 
 ### 일정마다 펜 노트
-- **Write with pen**을 누르면 그 일정 전용 reMarkable 노트북이 만들어지고 바로 열려요. 위치는 `Planner Notes` 폴더이고, 원하면 월별 하위 폴더로 나눌 수 있어요.
+- **New notebook**을 누르면 그 일정 전용 reMarkable 노트북이 만들어지고 바로 열려요. 팝업에서:
+  - **제목**(처음엔 날짜와 일정 제목)을 키보드로 고칠 수 있어요.
+  - **폴더**를 골라요. 설정의 기본 폴더(처음엔 `Planner Notes`)를 쓰거나, **Choose a folder…**로 reMarkable 폴더 중에서 골라요. 여러 단계 폴더(Work › Meetings › 2026)도, 맨 위 My files도 돼요.
+  - 새로 만들지 않고 **Link existing**으로 이미 있는 노트북을 연결할 수도 있어요.
+- 노트북이 연결되면 버튼이 **Open notebook**으로 바뀌고, 일정 화면에 노트북이 실제로 있는 폴더가 보여요(옮긴 뒤에도).
+- **Change**는 다른 노트북(새 노트북 또는 기존 노트북)으로 바꾸고, **Unlink**는 연결을 없애요. 둘 다 먼저 기존 노트북을 폴더에 그대로 둘지, reMarkable 휴지통으로 옮길지(복원 가능) 물어요.
+- 노트북 만들기·연결·바꾸기는 체험판이나 라이선스 키가 있어야 해요. Unlink는 키 없이도 돼요.
 - 일정 화면에 노트가 보여요. 1쪽이면 표지를, **2쪽 이상이면 앞 4쪽**을 한 줄로 보여 주고(4쪽보다 많으면 "+N"), 누르면 그 노트북이 열려요. reMarkable이 아직 썸네일을 만들지 않은 쪽은 줄 노트 모양으로 보여요.
 - `Planner Note Template`이라는 노트북을 만들어 두면 새 노트가 그 서식으로 시작해요.
 - 짧은 글은 키보드로 쓰는 **Memo**에 남길 수 있어요.
@@ -59,6 +65,11 @@ reMarkable 앱의 **사이드 메뉴에서 rePlanable**을 누르면 앱 안에�
 <img src="screen/ko/event-empty.png" width="240" alt="노트가 없는 일정">
 <img src="screen/ko/event.png" width="240" alt="노트가 있는 일정">
 <img src="screen/ko/memo.png" width="240" alt="메모">
+</p>
+<p>
+<img src="screen/ko/notebook-new.png" width="240" alt="새 노트북: 제목과 폴더">
+<img src="screen/ko/notebook-folder.png" width="240" alt="폴더 고르기">
+<img src="screen/ko/notebook-unlink.png" width="240" alt="연결 해제: 노트북을 둘지 휴지통으로 옮길지">
 </p>
 
 ### 캘린더 동기화
@@ -84,13 +95,12 @@ reMarkable 앱의 **사이드 메뉴에서 rePlanable**을 누르면 앱 안에�
 </p>
 
 ### 설정
-시작 화면 아래 버튼 줄 맨 오른쪽 ⚙ 버튼. 버튼을 누를 때마다 값이 바뀌어요.
+시작 화면 아래 버튼 줄 맨 오른쪽 ⚙ 버튼. 버튼을 누를 때마다 값이 바뀌어요. Default folder는 폴더 목록이 열려서 골라요.
 
 | 항목 | 내용 |
 |---|---|
-| Notes folder | 일정 노트북을 만들 폴더 (기본 Planner Notes, 키보드로 입력) |
+| Default folder | 새 일정 노트북을 만들 폴더, reMarkable 폴더에서 골라요 (기본 Planner Notes) |
 | Default calendar | 새 일정이 처음 저장될 캘린더 (쓰기 가능한 것만) |
-| Monthly subfolders | 노트를 월별 하위 폴더에 나눠 담기 |
 | Time zone | 일정 시간을 표시할 시간대 (Auto, Asia/Seoul, 도쿄, 런던, 뉴욕 등). 태블릿 자체는 UTC로 돌기 때문에 한국이면 Asia/Seoul로 두세요. 바꾸면 reMarkable 앱이 한 번 재시작돼요. |
 | Week starts on | 주 시작 요일 (일요일 / 월요일) |
 | Clock | 24시간제 / 12시간제 |
@@ -99,7 +109,7 @@ reMarkable 앱의 **사이드 메뉴에서 rePlanable**을 누르면 앱 안에�
 | Text size | 글자 크기 (작게 / 보통 / 크게) |
 | Keyboard | 키보드 언어: English + 한국어 / English only (EN/KO 키 없음) |
 | License | 라이선스 상태 (Unactivated / Trial / Activated)와 키 입력 |
-| About | 제품 정보: 버전(v3.0.0), 라이선스 상태, Wi-Fi MAC, 오픈소스 고지 |
+| About | 제품 정보: 버전(v3.1.0), 라이선스 상태, Wi-Fi MAC, 오픈소스 고지 |
 
 잠자기와 전원 버튼은 reMarkable 자체 기능을 그대로 따라요.
 
@@ -110,7 +120,7 @@ reMarkable 앱의 **사이드 메뉴에서 rePlanable**을 누르면 앱 안에�
 </p>
 
 ### 키보드
-제목, 메모, 폴더 이름, 계정 정보를 입력할 때 화면 아래에 나타나는 자체 키보드예요. 전자잉크에 맞게 키를 크게 만들었어요.
+제목, 메모, 노트북 제목, 계정 정보를 입력할 때 화면 아래에 나타나는 자체 키보드예요. 전자잉크에 맞게 키를 크게 만들었어요.
 Settings › Keyboard에서 영어 외에 쓸 언어를 골라요. 지금은 한국어만 고를 수 있어요(기본: English + 한국어). English only로 두면 EN/KO 키가 사라지고, 그만큼 Space가 넓어져요.
 
 <p>
@@ -150,7 +160,7 @@ Settings › Keyboard에서 영어 외에 쓸 언어를 골라요. 지금은 한
 
 - **열기**: reMarkable 앱 왼쪽 위 메뉴(☰)를 열고 **rePlanable**을 눌러요. 플래너가 앱 안, 상단 표시줄 아래에 열려요.
 - **나가기**: 메뉴(☰)를 열고 다른 항목(내 파일 등)을 누르면 돼요. 메뉴를 열었다가 바깥을 눌러 닫으면 플래너가 그대로 있어요.
-- **노트**: 일정의 Write with pen / Open notebook을 누르면 reMarkable 앱이 그 노트북을 바로 열어요.
+- **노트**: 일정의 New notebook / Open notebook을 누르면 reMarkable 앱이 그 노트북을 바로 열어요.
 - **잠자기**: reMarkable 자체의 잠자기와 전원 버튼이 그대로 동작해요.
 - **재부팅 뒤**: 메뉴의 rePlanable 항목은 태블릿을 다시 켜면 사라져요. reMarkable 화면 **위쪽 30% 영역에 세 손가락을 1초** 대면 reMarkable 앱이 한 번 재시작되고 메뉴에 다시 나타나요. 노트를 열어 둔 동안, 잠자기 중, 비밀번호 화면에서는 세 손가락이 동작하지 않아요.
 
@@ -167,7 +177,7 @@ Settings › Keyboard에서 영어 외에 쓸 언어를 골라요. 지금은 한
 2. 받은 패키지에서 **Install rePlanable.bat**(Windows) 또는 **Install rePlanable.command**(macOS)를 실행해요. PC에 따로 설치할 것은 없어요.
 3. 태블릿 SSH 비밀번호를 입력해요 (설정 › 일반 › 도움말 › 정보 › 저작권 및 라이선스에 있음). 비밀번호는 어디에도 저장되지 않아요.
 4. 설치 프로그램이 새로 설치인지 업데이트인지 버전과 함께 보여 줘요. 업데이트면 지금 쓰는 설정을 그대로 불러오고, 일정·노트·계정·라이선스는 건드리지 않아요.
-5. 설정 목록에서 번호를 눌러 원하는 항목(노트 폴더, 시간대, 주 시작 요일, 키보드, **공휴일 나라** 등)을 바꾸고 `I`를 누르면 설치돼요.
+5. 설정 목록에서 번호를 눌러 원하는 항목(기본 노트 폴더, 시간대, 주 시작 요일, 키보드, **공휴일 나라** 등)을 바꾸고 `I`를 누르면 설치돼요.
    - 바꾸기 전에 태블릿의 플래너 데이터를 PC의 `app/backups/<날짜-시간>/` 폴더에 먼저 복사해 둬요.
    - 메뉴에 rePlanable을 넣기 위해 **xovi**(reMarkable 앱용 오픈소스 확장 로더)도 함께 설치해요. 이미 xovi가 있으면 그것을 써요.
    - 마지막에 reMarkable 앱이 한 번 재시작돼요. 잠금 비밀번호를 물으면 풀어 주세요.
@@ -175,10 +185,12 @@ Settings › Keyboard에서 영어 외에 쓸 언어를 골라요. 지금은 한
 
 **제거**: 같은 설치 프로그램을 실행하고 `U`를 누르면 돼요. 라이선스(와 체험 기록)를 남겨 둘지 먼저 물어보고, `REMOVE`를 입력해야 지워요. 설치 프로그램이 넣은 xovi도 함께 지워요. 플래너에서 만든 노트북은 일반 reMarkable 노트북이라 그대로 남아요.
 
+자세한 설치, 네이버·Google 연결 방법은 [README](README.md)에 있어요.
+
 ## 라이선스 키
 처음 설치하면 **Unactivated** 상태예요. 이 상태에서도 대부분 그대로 쓸 수 있어요. 일정 보기, 태블릿 캘린더(My calendar)의 일정 추가·편집·삭제, 메모, 외부 캘린더(네이버·iCloud·Google) 연결과 동기화가 모두 돼요. 체험이나 라이선스 키가 있어야 하는 건 두 가지뿐이에요.
 
-- **노트 연결**: 일정에서 손글씨 노트북을 만들고 여는 기능
+- **노트 연결**: 일정에서 손글씨 노트북을 만들고, 연결하고, 바꾸고, 여는 기능
 - **외부 캘린더 일정 수정**: 네이버·iCloud·Google 같은 외부 캘린더의 일정을 태블릿에서 추가·편집·삭제하는 기능. 외부 캘린더 일정은 계속 동기화되어 보이지만, 새 일정의 캘린더 목록에 나오지 않고 Edit 버튼이 흐리게 보여요.
 
 - **Trial Activate**: 3개월 무료 체험이 시작되고 **Trial**(남은 일수)로 표시돼요. 체험이 끝나면 **Trial ended**가 되고, 위 두 기능만 다시 막혀요.
@@ -201,7 +213,8 @@ Settings › Keyboard에서 영어 외에 쓸 언어를 골라요. 지금은 한
 ## 만든 방법
 
 Qt 6 / QML 앱이에요. 화면은 xovi로 reMarkable 앱 안에 페이지로 들어가고(rePlanable의 코드는 앱 안에서 실행되지 않고 화면 정의만 들어가요), CalDAV·시간대·라이선스·저장은 태블릿 안의 작은 백그라운드 프로그램이 맡아요.
-일정 로직(반복 규칙, iCalendar, CalDAV 동기화)은 테스트로 검증하고, PC에서 태블릿과 같은 화면을 띄워 보는 미리보기 도구도 들어 있어요.
+일정 로직(반복 규칙, iCalendar, CalDAV 동기화)은 테스트로 검증해요.
+설계 문서는 [DESIGN.md](DESIGN.md)를 보세요.
 
 ## 오픈소스 고지
 rePlanable은 OpenMove(MIT), Noto Sans KR·Noto Serif KR 글꼴(SIL OFL 1.1), Qt 6(LGPL v3, 태블릿의 라이브러리에 동적 링크)를 사용해요.
