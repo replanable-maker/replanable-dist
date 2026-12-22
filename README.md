@@ -16,9 +16,9 @@ reMarkable 앱의 **사이드 메뉴에서 rePlanable**을 누르면 앱 안에�
 **라이선스 없이도 거의 모든 기능을 쓸 수 있어요.** 일정 보기, 태블릿 캘린더의 일정 추가·편집·삭제, 메모, 외부 캘린더 연결과 동기화가 모두 무료예요. 일정에 손글씨 노트북 연결하기와 외부 캘린더 일정을 태블릿에서 고치기, 이 두 가지만 3개월 무료 체험이나 라이선스 키가 필요해요 (아래 "라이선스 키" 참고).
 
 <p>
-<img src="screens/ko/today.png" width="240" alt="오늘 화면">
-<img src="screens/ko/month.png" width="240" alt="월 보기">
-<img src="screens/ko/week.png" width="240" alt="주 보기">
+<img src="screen/ko/today.png" width="240" alt="오늘 화면">
+<img src="screen/ko/month.png" width="240" alt="월 보기">
+<img src="screen/ko/week.png" width="240" alt="주 보기">
 </p>
 
 ## 이런 분께
@@ -37,9 +37,9 @@ reMarkable 앱의 **사이드 메뉴에서 rePlanable**을 누르면 앱 안에�
 - 화면 뒤에 rePlanable 로고가 옅게 깔려 있어요 (노트가 연결된 일정 화면에서는 빠져요).
 
 <p>
-<img src="screens/ko/new.png" width="240" alt="새 일정">
-<img src="screens/ko/picker.png" width="240" alt="날짜 선택">
-<img src="screens/ko/edit.png" width="240" alt="일정 편집">
+<img src="screen/ko/new.png" width="240" alt="새 일정">
+<img src="screen/ko/picker.png" width="240" alt="날짜 선택">
+<img src="screen/ko/edit.png" width="240" alt="일정 편집">
 </p>
 
 ### 일정 만들기·편집
@@ -56,9 +56,9 @@ reMarkable 앱의 **사이드 메뉴에서 rePlanable**을 누르면 앱 안에�
 - 짧은 글은 키보드로 쓰는 **Memo**에 남길 수 있어요.
 
 <p>
-<img src="screens/ko/event-empty.png" width="240" alt="노트가 없는 일정">
-<img src="screens/ko/event.png" width="240" alt="노트가 있는 일정">
-<img src="screens/ko/memo.png" width="240" alt="메모">
+<img src="screen/ko/event-empty.png" width="240" alt="노트가 없는 일정">
+<img src="screen/ko/event.png" width="240" alt="노트가 있는 일정">
+<img src="screen/ko/memo.png" width="240" alt="메모">
 </p>
 
 ### 캘린더 동기화
@@ -77,10 +77,10 @@ reMarkable 앱의 **사이드 메뉴에서 rePlanable**을 누르면 앱 안에�
 - 캘린더 목록에서 캘린더를 누르면 **Edit calendar** 화면이 열려요. 이름, 연결 정보와 함께 **Color**(9가지)를 고를 수 있어요. 고른 색은 오늘·주·월 보기의 일정 표시에 쓰이고, 태블릿에만 저장돼요.
 
 <p>
-<img src="screens/ko/calendars.png" width="240" alt="캘린더 목록">
-<img src="screens/ko/account.png" width="240" alt="계정 종류">
-<img src="screens/ko/account-form.png" width="240" alt="계정 연결">
-<img src="screens/ko/calendar-edit.png" width="240" alt="캘린더 편집">
+<img src="screen/ko/calendars.png" width="240" alt="캘린더 목록">
+<img src="screen/ko/account.png" width="240" alt="계정 종류">
+<img src="screen/ko/account-form.png" width="240" alt="계정 연결">
+<img src="screen/ko/calendar-edit.png" width="240" alt="캘린더 편집">
 </p>
 
 ### 설정
@@ -104,9 +104,9 @@ reMarkable 앱의 **사이드 메뉴에서 rePlanable**을 누르면 앱 안에�
 잠자기와 전원 버튼은 reMarkable 자체 기능을 그대로 따라요.
 
 <p>
-<img src="screens/ko/settings.png" width="240" alt="설정 화면">
-<img src="screens/ko/about.png" width="240" alt="제품 정보">
-<img src="screens/ko/license.png" width="240" alt="라이선스">
+<img src="screen/ko/settings.png" width="240" alt="설정 화면">
+<img src="screen/ko/about.png" width="240" alt="제품 정보">
+<img src="screen/ko/license.png" width="240" alt="라이선스">
 </p>
 
 ### 키보드
@@ -114,9 +114,9 @@ reMarkable 앱의 **사이드 메뉴에서 rePlanable**을 누르면 앱 안에�
 Settings › Keyboard에서 영어 외에 쓸 언어를 골라요. 지금은 한국어만 고를 수 있어요(기본: English + 한국어). English only로 두면 EN/KO 키가 사라지고, 그만큼 Space가 넓어져요.
 
 <p>
-<img src="screens/ko/keyboard-ko.png" width="360" alt="한글 키보드">
-<img src="screens/ko/keyboard-en.png" width="360" alt="영문 키보드">
-<img src="screens/ko/keyboard-num.png" width="360" alt="기호 키보드">
+<img src="screen/ko/keyboard-ko.png" width="360" alt="한글 키보드">
+<img src="screen/ko/keyboard-en.png" width="360" alt="영문 키보드">
+<img src="screen/ko/keyboard-num.png" width="360" alt="기호 키보드">
 </p>
 
 - **두벌식 한글**이 기본이에요. 자모를 치면 바로 글자로 조합되고, ⌫를 누르면 자모 하나씩 지워져요 (한 → 하 → ㅎ).
