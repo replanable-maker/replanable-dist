@@ -172,8 +172,6 @@ Everything above works the same in any language. On top of it, rePlanable has a 
 
 **Uninstall**: run the same installer and press `U`. It first asks whether to keep the license (and trial) on the tablet, and removes only after you type `REMOVE`. xovi is removed too if the installer put it there. Notebooks made from the planner are ordinary reMarkable notebooks and stay.
 
-Full install steps and how to connect Google and Naver are in the [README](README.md) (Korean).
-
 ## License key
 A new install starts **Unactivated**. Almost everything works: viewing events, adding, editing and deleting events in the tablet's own calendar (My calendar), memos, and connecting and syncing online calendars (iCloud, Google, CalDAV, Naver). Only two things need a trial or a key:
 
@@ -201,7 +199,6 @@ A key works only on that tablet.
 
 A Qt 6 / QML app. Its screens go into the reMarkable app as a page through xovi (only the screen definitions; none of rePlanable's code runs in the app), and a small background program on the tablet takes care of CalDAV, time zones, the license and saving.
 The calendar logic (repeat rules, iCalendar, CalDAV sync) is covered by tests, and a PC preview tool shows the same screens as the tablet.
-The design notes are in [DESIGN.md](DESIGN.md).
 
 ## Open source notices
 rePlanable uses OpenMove (MIT), the Noto Sans KR and Noto Serif KR fonts (SIL OFL 1.1) and Qt 6 (LGPL v3, dynamically linked to the libraries on the tablet).
