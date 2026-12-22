@@ -2,7 +2,7 @@
 
 # rePlanable: Planner for reMarkable Paper Pro Move
 
-**Version 3.0.0** · 
+**Version 3.1.0** · 
 
 [English](intro_en.md) | [한국어](intro_ko.md)
 
