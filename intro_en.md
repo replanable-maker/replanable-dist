@@ -2,7 +2,7 @@
 
 # rePlanable: a calendar planner for the reMarkable Paper Pro Move
 
-**Version 3.0.0** · [한국어](intro_ko.md)
+**Version 3.1.0** · [한국어](intro_ko.md)
 
 The best thing about a reMarkable is that it does nothing but notes. No notifications, no apps, just writing.
 rePlanable keeps it that way and adds the one thing a note-taker really needs: a **planner**.
@@ -46,10 +46,16 @@ It is built for e-ink and redraws only what changes.
 - All-day and multi-day events, start and end times (buttons in 15-minute and 1-hour steps), and a calendar for picking dates.
 - Repeat: daily, weekly, monthly, yearly and more. When you change or delete a repeating event, choose "this one / this and following / all".
 - Choose which calendar to save to (only writable calendars are listed). The default calendar is set in Settings.
-- Deleting an event with a notebook leaves the notebook; delete it in the reMarkable app if you no longer need it.
+- Deleting an event that has a notebook asks **Delete notes too?**: its notebook can go to the reMarkable trash (where you can still restore it) or stay where it is.
 
 ### A pen notebook for every event
-- **Write with pen** creates a reMarkable notebook just for that event and opens it, in the `Planner Notes` folder (optionally in monthly subfolders).
+- **New notebook** makes a reMarkable notebook just for that event and opens it. A popup lets you:
+  - change its **title** (the date and event title to start with) with the keyboard;
+  - pick the **folder**: the default folder from Settings (`Planner Notes` to start with), or **Choose a folder…** to pick any of your reMarkable folders, nested ones (Work › Meetings › 2026) and the top of My files included;
+  - or **Link existing**: link a notebook you already have instead of making a new one.
+- Once a notebook is linked, the button reads **Open notebook**, and the event shows the folder the notebook is really in (also after you move it).
+- **Change** links another notebook (a new one or an existing one); **Unlink** takes the link away. Both first ask what to do with the old notebook: keep it in its folder, or move it to the reMarkable trash, where you can still restore it.
+- Making, linking and changing notebooks needs a trial or license key; Unlink works without one.
 - The event shows the notebook: its cover for one page, or **its first 4 pages** in a row for two or more ("+N" when there are more); tap one to open the notebook. A page the reMarkable has not made a thumbnail for yet shows as lined paper.
 - Make a notebook named `Planner Note Template` and new notes start from its pages.
 - For short text, use the typed **Memo**.
@@ -58,6 +64,11 @@ It is built for e-ink and redraws only what changes.
 <img src="screen/en/event-empty.png" width="240" alt="An event with no notebook yet">
 <img src="screen/en/event.png" width="240" alt="An event with its notebook">
 <img src="screen/en/memo.png" width="240" alt="Memo">
+</p>
+<p>
+<img src="screen/en/notebook-new.png" width="240" alt="New notebook: title and folder">
+<img src="screen/en/notebook-folder.png" width="240" alt="Choosing a folder">
+<img src="screen/en/notebook-unlink.png" width="240" alt="Unlink: keep the notebook or move it to the trash">
 </p>
 
 ### Calendar sync
@@ -83,13 +94,12 @@ It is built for e-ink and redraws only what changes.
 </p>
 
 ### Settings
-The ⚙ button at the right end of the start screen's bottom bar. Each tap on a button moves to the next value.
+The ⚙ button at the right end of the start screen's bottom bar. Each tap on a button moves to the next value; Default folder opens your folders to pick from.
 
 | Item | What it does |
 |---|---|
-| Notes folder | Folder for event notebooks (default: Planner Notes) |
+| Default folder | Folder new event notebooks go to, picked from your reMarkable folders (default: Planner Notes) |
 | Default calendar | Calendar new events are saved to first (writable ones only) |
-| Monthly subfolders | Put notes in a subfolder per month |
 | Time zone | Time zone for event times (Auto or one of 11 zones). The tablet itself runs in UTC, so pick your zone. Changing it restarts the reMarkable app once. |
 | Week starts on | Sunday / Monday |
 | Clock | 24-hour / 12-hour |
@@ -98,7 +108,7 @@ The ⚙ button at the right end of the start screen's bottom bar. Each tap on a 
 | Text size | Small / Normal / Large |
 | Keyboard | English + 한국어 / English only |
 | License | Unactivated / Trial / Activated, key entry |
-| About | Version (v3.0.0), license, Wi-Fi MAC, open source notices |
+| About | Version (v3.1.0), license, Wi-Fi MAC, open source notices |
 
 Sleep and the power button work as the reMarkable's own.
 
@@ -109,7 +119,7 @@ Sleep and the power button work as the reMarkable's own.
 </p>
 
 ### Keyboard
-A built-in keyboard appears at the bottom whenever you type a title, memo, folder name or account details. The keys are large, for e-ink.
+A built-in keyboard appears at the bottom whenever you type a title, memo, notebook title or account details. The keys are large, for e-ink.
 **Settings › Keyboard** picks the languages: English only, or English + Korean (한국어). With English only there is no EN/KO key and Space is wider.
 
 <p>
@@ -147,7 +157,7 @@ Everything above works the same in any language. On top of it, rePlanable has a 
 
 - **Open**: open the reMarkable app's menu (☰, top left) and tap **rePlanable**. The planner opens inside the app, under its top bar.
 - **Leave**: open the menu (☰) and tap any other item (My files and so on). Opening the menu and tapping outside it keeps the planner open.
-- **Notes**: Write with pen / Open notebook on an event opens the notebook in the reMarkable app straight away.
+- **Notes**: New notebook / Open notebook on an event opens the notebook in the reMarkable app straight away.
 - **Sleep**: the reMarkable's own sleep and power button work as usual.
 - **After a restart**: the rePlanable menu item is gone once the tablet restarts. Hold **three fingers for one second in the top 30%** of the screen: the reMarkable app restarts once and the item is back. The three-finger hold does nothing while a notebook is open, while the tablet is asleep or on the passcode screen.
 
@@ -164,7 +174,7 @@ Everything above works the same in any language. On top of it, rePlanable has a 
 2. In the package, run **Install rePlanable.bat** (Windows) or **Install rePlanable.command** (macOS). Nothing is installed on the computer.
 3. Enter the tablet's SSH password (Settings › General › Help › About › Copyrights and licenses). It is not saved anywhere.
 4. The installer shows whether this is a new install or an update, with the versions. On an update it loads your current settings, and leaves your events, notes, accounts and license alone.
-5. Change any item in the settings list by its number (notes folder, time zone, week start, keyboard, **public holidays country** and more), then press `I` to install.
+5. Change any item in the settings list by its number (default notes folder, time zone, week start, keyboard, **public holidays country** and more), then press `I` to install.
    - Before anything changes, the planner's data on the tablet is copied to `app/backups/<date-time>/` on the computer.
    - To put rePlanable in the menu, it also installs **xovi** (an open-source extension loader for the reMarkable app). If xovi is already on the tablet, that one is used.
    - The reMarkable app restarts once at the end; unlock the tablet if it asks for its passcode.
@@ -175,7 +185,7 @@ Everything above works the same in any language. On top of it, rePlanable has a 
 ## License key
 A new install starts **Unactivated**. Almost everything works: viewing events, adding, editing and deleting events in the tablet's own calendar (My calendar), memos, and connecting and syncing online calendars (iCloud, Google, CalDAV, Naver). Only two things need a trial or a key:
 
-- **Linking notebooks**: making and opening handwritten notebooks from events
+- **Linking notebooks**: making, linking, changing and opening handwritten notebooks from events
 - **Changing events in online calendars**: adding, editing or deleting events in iCloud, Google, CalDAV or Naver calendars from the tablet. Their events keep syncing and showing, but those calendars are left out of the list for new events and the Edit button is dimmed.
 
 - **Trial Activate** starts a free 3-month trial, shown as **Trial** with the days left. When it ends it shows **Trial ended** and only those two things are blocked again.
@@ -198,7 +208,7 @@ A key works only on that tablet.
 ## How it is made
 
 A Qt 6 / QML app. Its screens go into the reMarkable app as a page through xovi (only the screen definitions; none of rePlanable's code runs in the app), and a small background program on the tablet takes care of CalDAV, time zones, the license and saving.
-The calendar logic (repeat rules, iCalendar, CalDAV sync) is covered by tests, and a PC preview tool shows the same screens as the tablet.
+The calendar logic (repeat rules, iCalendar, CalDAV sync) is covered by tests.
 
 ## Open source notices
 rePlanable uses OpenMove (MIT), the Noto Sans KR and Noto Serif KR fonts (SIL OFL 1.1) and Qt 6 (LGPL v3, dynamically linked to the libraries on the tablet).
