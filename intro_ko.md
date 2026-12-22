@@ -185,8 +185,6 @@ Settings › Keyboard에서 영어 외에 쓸 언어를 골라요. 지금은 한
 
 **제거**: 같은 설치 프로그램을 실행하고 `U`를 누르면 돼요. 라이선스(와 체험 기록)를 남겨 둘지 먼저 물어보고, `REMOVE`를 입력해야 지워요. 설치 프로그램이 넣은 xovi도 함께 지워요. 플래너에서 만든 노트북은 일반 reMarkable 노트북이라 그대로 남아요.
 
-자세한 설치, 네이버·Google 연결 방법은 [README](README.md)에 있어요.
-
 ## 라이선스 키
 처음 설치하면 **Unactivated** 상태예요. 이 상태에서도 대부분 그대로 쓸 수 있어요. 일정 보기, 태블릿 캘린더(My calendar)의 일정 추가·편집·삭제, 메모, 외부 캘린더(네이버·iCloud·Google) 연결과 동기화가 모두 돼요. 체험이나 라이선스 키가 있어야 하는 건 두 가지뿐이에요.
 
@@ -214,7 +212,6 @@ Settings › Keyboard에서 영어 외에 쓸 언어를 골라요. 지금은 한
 
 Qt 6 / QML 앱이에요. 화면은 xovi로 reMarkable 앱 안에 페이지로 들어가고(rePlanable의 코드는 앱 안에서 실행되지 않고 화면 정의만 들어가요), CalDAV·시간대·라이선스·저장은 태블릿 안의 작은 백그라운드 프로그램이 맡아요.
 일정 로직(반복 규칙, iCalendar, CalDAV 동기화)은 테스트로 검증해요.
-설계 문서는 [DESIGN.md](DESIGN.md)를 보세요.
 
 ## 오픈소스 고지
 rePlanable은 OpenMove(MIT), Noto Sans KR·Noto Serif KR 글꼴(SIL OFL 1.1), Qt 6(LGPL v3, 태블릿의 라이브러리에 동적 링크)를 사용해요.
